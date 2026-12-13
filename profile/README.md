@@ -1,4 +1,4 @@
-<p align="center"><img src="header.png" alt="LegalWall" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/legalwall/.github/main/profile/header.png" alt="LegalWall" width="100%"></p>
 
 LegalWall is a network filter that works at the system level. It distributes traffic between the direct connection and the secure connection according to the rules you set. Whatever the state of the secure connection, it allows direct connections to addresses that do not require one and does not permit connections without a secure connection to addresses that need one.
 
