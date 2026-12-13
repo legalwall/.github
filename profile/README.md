@@ -4,3 +4,4 @@ LegalWall is a network filter that works at the system level. It distributes tra
 
 - Website: [legalwall.app](https://legalwall.app)
 - Open core: [legalwall-core](https://github.com/legalwall/legalwall-core) — the part of the filter that makes every decision about connections, with its tests. License: GPL-3.0.
+- Address lists: [legalwall-list](https://github.com/legalwall/legalwall-list) — lists for subscriptions in LegalWall. License: MIT.
